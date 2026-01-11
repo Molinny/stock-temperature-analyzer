@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 项目特定
+config.py          # 不包含敏感信息的配置文件
+*.db              # 数据库文件
+output/           # 输出目录（如果生成文件多）
+*.xlsx            # Excel输出文件（可选）
+temp/             # 临时文件
+
+# 日志
+*.log
